@@ -12,7 +12,7 @@
 * 5. Tkinter GUI module.
 
 **NOTE:** Files must not contain any blank spaces in their names. The program only reads .out extensions,
-    thus if you have a .log file, rename it to a .out file e.g. 'Reactant A.log' must be renamed to     'Reactant_A.out' 
+    thus if you have a .log file, for example 'Reactant A.log' --> must be renamed to 'Reactant_A.out' 
 
 **HOW IT WORKS**
 
