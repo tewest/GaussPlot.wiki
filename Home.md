@@ -25,8 +25,8 @@ formula to determine the number of energy points along the reaction coordinate. 
     program prompts for.
     
     * The program will then ask the user for the number of files at each 
-    successive step along the reaction path (reaction coordinate), and then give the user
-    a prompt to open the Gaussian output file. 
+    successive step along the reaction path (reaction coordinate), and then 
+give the user a prompt to open the Gaussian output file. 
  
     * Below is an example of how to properly enter the information:
        
