@@ -11,6 +11,8 @@
 * 4. Matplotlib module.
 * 5. Tkinter GUI module.
 
+*NOTE:* Currently only works with non extrapolative methods, working on integrating the option to select for finding energies when an extrapolation is done within Gaussian.
+
 **HOW IT WORKS**
 
 The program will first ask you for the # of steps in the reaction path, it then uses this information in a 
