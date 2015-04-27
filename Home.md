@@ -6,7 +6,7 @@
 **DEPENDENCIES**
 
 * 1. Python 3.4 (It should work with 2.7 though I have not tested it.)
-* 2. Windows (may work on linux, havent tested it.). 
+* 2. Windows (may work on linux with minor code adjustments). 
 * 3. Gaussian 09 Computational Software Suite Output files. 
 * 4. Matplotlib module.
 * 5. Tkinter GUI module.
