@@ -18,7 +18,7 @@ formula to determine the number of energy points along the reaction coordinate. 
 
 **VIDEO TUTORIAL**
 
-[Click here for a Video tutorial on install instructions](https://www.youtube.com/watch?v=eQ1AO4qb7rI&feature=youtu.be)
+[Click here for a Video tutorial on how to use this program](https://www.youtube.com/watch?v=eQ1AO4qb7rI&feature=youtu.be)
 
 ***TUTORIAL***
 
