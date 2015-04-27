@@ -16,10 +16,6 @@
 The program will first ask you for the # of steps in the reaction path, it then uses this information in a 
 formula to determine the number of energy points along the reaction coordinate. For instance, if 2 is entered we can go up and down the hill in either direction so in total there will be 5 points e.g. Reactants --> [TS1] ---> Intermediate ---> [TS2] ---> Products. Similarly if there is only 1 step, then there are 3 total points along the reaction path e.g. Reactants ---> [TS1] ---> Products. It then simply asks for the # of files at each point along the coordinate and compiles the files into a list. The program iterates through the list of files and searches each file by taking every single word and value from the file and again puts them into a list. The program flips the list and takes the first occurrence of 'Free' and the energy value after it. Since, Free energy is always the last value printed from the --Thermochemistry-- section it is able to easily find the value for the free energy of formation. It then uses a formula to determine the free energy change at each point along the reaction path, the calculation rounds the atomic units to 4 decimal places to remove noise from the quantum mechanical calculation and then converts it into kcal/mol. From there the free energy change is determined at each step and plotted with the matplotlib library.      
 
-**VIDEO TUTORIAL**
-
-[Click here for a Video tutorial on how to use this program](https://www.youtube.com/watch?v=eQ1AO4qb7rI&feature=youtu.be)
-
 **TUTORIAL**
 
     * Steps in the reaction refers to the number of transition sates or
