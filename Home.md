@@ -11,7 +11,8 @@
 * 4. Matplotlib module.
 * 5. Tkinter GUI module.
 
-**NOTE:** Currently only works with non extrapolative methods, working on integrating the option to select for finding energies when an extrapolation is done in Gaussian.
+**NOTE:** Files must not contain any blank spaces in their names. The program only reads .out extensions,
+    thus if you have a .log file, rename it to .out! e.g. 'Reactant A.log' must be renamed to 'Reactant_A.out' 
 
 **HOW IT WORKS**
 
@@ -26,8 +27,7 @@ formula to determine the number of energy points along the reaction coordinate. 
     
     * The program will then ask the user for the number of files at each 
     successive step along the reaction path (reaction coordinate), and then give the user
-    a prompt to open the Gaussian output file. Note: The program only reads .out extensions,
-    thus if you have a .log file, rename it to .out!
+    a prompt to open the Gaussian output file. 
  
     * Below is an example of how to properly enter the information:
        
