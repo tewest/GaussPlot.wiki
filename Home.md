@@ -44,7 +44,7 @@ formula to determine the number of energy points along the reaction coordinate. 
     1) The reaction above has 2 transition states, so the first prompt we
     enter  is 2.
     2) The 1st point on the reaction coordinate is A+B, enter the number of 
-files at this point.
+    files at this point.
     3) Next we are at the first TS which is [C], enter the number of files here.
     4) Again we are now at D so enter the number of Files. 
     5) Rinse and repeat until you are at the last step of the reaction path.
