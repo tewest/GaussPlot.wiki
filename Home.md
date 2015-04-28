@@ -20,7 +20,7 @@ formula to determine the number of energy points along the reaction coordinate. 
 
 **TUTORIAL**
 
-    * Steps in the reaction refers to the number of transition sates or
+    * Steps in the reaction refers to the number of transition states or
     energy barriers to the reaction process. The first entity the 
     program prompts for.
     
@@ -33,9 +33,9 @@ formula to determine the number of energy points along the reaction coordinate. 
                                 [C]
                                 ____       [E]
                                |    |     ____
-                               |    |    |    |  F
+                               |    |    |    |  
                           _____|    |    |    |_____
-                          A + B     |    |
+                          A + B     |    |       F
                                     |____|     
                                       D
     ----------------------------------------------------------------------
